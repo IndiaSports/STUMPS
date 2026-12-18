@@ -1,548 +1,74 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>STUMPS ~ | Official Telegram</title>
-  <link rel="dns-prefetch" href="https://t.me">
-  <link rel="preconnect" href="https://t.me" crossorigin>
-  <link rel="preload" as="image" href="https://i.pinimg.com/1200x/b2/88/29/b288298b7f0af2d909de3be4e3b393ca.jpg" fetchpriority="high">
-  <link rel="preload" as="image" href="https://d1yei2z3i6k35z.cloudfront.net/13184094/6b03fcfe555184.79880462_photo_2026-10-31_10-37-28.jpg" fetchpriority="high">
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1206740738366078');
-    fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1206740738366078&ev=PageView&noscript=1"></noscript>
-  <style>
-    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-    :root{
-      --bg:#ffffff;
-      --surface:#f8fafc;
-      --ink:#0f172a;
-      --muted:#475569;
-      --subtle:#64748b;
-      --line:#e2e8f0;
-      --tg:#2481cc;
-      --tg-dark:#1b6bab;
-      --green:#16a34a;
-    }
-    html,body{width:100%;min-height:100dvh;background:var(--bg);color:var(--ink)}
-    body{
-      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-      padding-bottom:88px;
-      -webkit-font-smoothing:antialiased;
-    }
-
-    /* Full-width Edge-to-Edge Banner */
-    .hero-banner{
-      position:relative;
-      width:100%;
-      height:200px;
-      background:#0f172a;
-      overflow:hidden;
-    }
-    .hero-banner img{
-      width:100%;
-      height:100%;
-      object-fit:cover;
-      display:block;
-      filter:brightness(.88) contrast(1.05);
-    }
-    .hero-banner::after{
-      content:"";
-      position:absolute;
-      inset:0;
-      background:linear-gradient(180deg,rgba(15,23,42,.25) 0%,rgba(15,23,42,.72) 100%);
-    }
-    .live-pill{
-      position:absolute;
-      top:16px;
-      left:16px;
-      z-index:2;
-      display:inline-flex;
-      align-items:center;
-      gap:7px;
-      background:rgba(15,23,42,.82);
-      backdrop-filter:blur(8px);
-      border:1px solid rgba(255,255,255,.14);
-      color:#fff;
-      font-size:11px;
-      font-weight:700;
-      padding:6px 12px;
-      border-radius:999px;
-      letter-spacing:.6px;
-    }
-    .live-dot{
-      width:7px;
-      height:7px;
-      border-radius:50%;
-      background:#22c55e;
-      box-shadow:0 0 0 3px rgba(34,197,94,.28);
-    }
-
-    /* Full-width Content Container */
-    .wrap{
-      width:100%;
-      max-width:720px;
-      margin:0 auto;
-      padding:0 20px;
-    }
-
-    /* Profile Header */
-    .profile-section{
-      width:100%;
-      text-align:center;
-      padding-bottom:28px;
-      border-bottom:1px solid var(--line);
-    }
-    .avatar{
-      width:112px;
-      height:112px;
-      margin:-56px auto 14px;
-      position:relative;
-      z-index:2;
-      border-radius:50%;
-      object-fit:cover;
-      border:4px solid #fff;
-      display:block;
-      background:#e2e8f0;
-      box-shadow:0 10px 26px rgba(15,23,42,.16);
-    }
-    .name{
-      font-size:28px;
-      font-weight:800;
-      letter-spacing:-.5px;
-      color:var(--ink);
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      gap:7px;
-    }
-    .subs{
-      margin-top:6px;
-      font-size:14px;
-      font-weight:700;
-      color:var(--tg);
-      letter-spacing:.2px;
-    }
-    .bio{
-      margin:14px auto 24px;
-      font-size:15px;
-      color:var(--muted);
-      line-height:1.6;
-      max-width:520px;
-    }
-    .bio b{color:var(--ink);font-weight:700}
-
-    /* Classic Horizontal Stats Strip (No Cards) */
-    .stats-strip{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      border-top:1px solid var(--line);
-      border-bottom:1px solid var(--line);
-      margin-bottom:24px;
-    }
-    .stat-item{
-      padding:16px 8px;
-      position:relative;
-    }
-    .stat-item + .stat-item::before{
-      content:"";
-      position:absolute;
-      left:0;
-      top:22%;
-      bottom:22%;
-      width:1px;
-      background:var(--line);
-    }
-    .stat-val{
-      font-size:18px;
-      font-weight:800;
-      color:var(--ink);
-      letter-spacing:-.3px;
-    }
-    .stat-lbl{
-      font-size:12px;
-      font-weight:600;
-      color:var(--subtle);
-      margin-top:3px;
-      text-transform:uppercase;
-      letter-spacing:.5px;
-    }
-
-    /* Clean Feature List */
-    .features{
-      display:grid;
-      grid-template-columns:repeat(2,1fr);
-      gap:10px 16px;
-      text-align:left;
-      margin-bottom:26px;
-    }
-    .feat{
-      padding:12px 14px;
-      background:var(--surface);
-      border-left:3px solid var(--tg);
-      font-size:13.5px;
-      font-weight:600;
-      color:var(--ink);
-      display:flex;
-      align-items:center;
-      gap:8px;
-    }
-
-    /* Primary Button */
-    .join-btn{
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      gap:10px;
-      width:100%;
-      height:54px;
-      background:var(--tg);
-      color:#fff;
-      font-size:15.5px;
-      font-weight:700;
-      letter-spacing:.5px;
-      text-transform:uppercase;
-      border:none;
-      border-radius:10px;
-      cursor:pointer;
-      transition:transform .12s ease,background .15s ease,box-shadow .15s ease;
-      box-shadow:0 8px 20px rgba(36,129,204,.26);
-    }
-    .join-btn:hover{background:var(--tg-dark)}
-    .join-btn:active{transform:scale(.985);background:var(--tg-dark)}
-
-    /* Full-width Updates Band */
-    .updates-band{
-      width:100%;
-      background:var(--surface);
-      padding:26px 0;
-      border-bottom:1px solid var(--line);
-    }
-    .updates-head{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      margin-bottom:14px;
-    }
-    .updates-title{
-      font-size:13px;
-      font-weight:800;
-      text-transform:uppercase;
-      letter-spacing:.7px;
-      color:var(--ink);
-    }
-    .verified-tag{
-      background:#ecfdf5;
-      color:#047857;
-      border:1px solid #a7f3d0;
-      padding:4px 10px;
-      border-radius:999px;
-      font-size:11px;
-      font-weight:700;
-      letter-spacing:.3px;
-    }
-    .msg-list{
-      display:flex;
-      flex-direction:column;
-      gap:12px;
-    }
-    .msg-item{
-      background:#fff;
-      border:1px solid var(--line);
-      border-left:3px solid var(--tg);
-      padding:13px 16px;
-      font-size:13.5px;
-      color:var(--muted);
-      line-height:1.55;
-    }
-    .msg-item strong{color:var(--ink)}
-
-    /* Classic Footer */
-    .meta-footer{
-      width:100%;
-      padding:18px 0 24px;
-    }
-    .meta-footer-inner{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      font-size:12.5px;
-      color:var(--subtle);
-    }
-    .handle{
-      color:var(--tg);
-      font-weight:700;
-      text-decoration:none;
-    }
-    .handle:hover{text-decoration:underline}
-
-    /* Fixed Bottom Bar */
-    .bottom-bar{
-      position:fixed;
-      left:0;
-      right:0;
-      bottom:0;
-      z-index:40;
-      background:rgba(255,255,255,.96);
-      backdrop-filter:blur(12px);
-      border-top:1px solid var(--line);
-      padding:12px 16px calc(12px + env(safe-area-inset-bottom));
-      box-shadow:0 -6px 20px rgba(15,23,42,.06);
-    }
-    .bottom-inner{
-      max-width:720px;
-      margin:0 auto;
-    }
-
-    /* 21+ Popup Modal */
-    .modal-backdrop{
-      position:fixed;
-      inset:0;
-      z-index:100;
-      background:rgba(15,23,42,.66);
-      backdrop-filter:blur(6px);
-      display:none;
-      align-items:center;
-      justify-content:center;
-      padding:18px;
-    }
-    .modal-backdrop.show{display:flex;animation:fadeIn .18s ease-out}
-    .modal-card{
-      width:100%;
-      max-width:360px;
-      background:#fff;
-      border-radius:16px;
-      padding:26px 22px 22px;
-      text-align:center;
-      box-shadow:0 24px 50px rgba(0,0,0,.28);
-    }
-    .modal-badge{
-      display:inline-block;
-      background:#eff6ff;
-      color:#1d4ed8;
-      font-size:11px;
-      font-weight:800;
-      letter-spacing:.5px;
-      padding:4px 10px;
-      border-radius:999px;
-      margin-bottom:10px;
-    }
-    .modal-title{
-      font-size:23px;
-      font-weight:800;
-      color:var(--ink);
-      margin-bottom:8px;
-    }
-    .modal-sub{
-      font-size:13.5px;
-      color:var(--muted);
-      line-height:1.5;
-      margin-bottom:20px;
-    }
-    .modal-actions{
-      display:grid;
-      grid-template-columns:1fr 1.35fr;
-      gap:10px;
-    }
-    .btn-no{
-      height:46px;
-      border-radius:10px;
-      border:1px solid #cbd5e1;
-      background:#f8fafc;
-      color:#334155;
-      font-size:14px;
-      font-weight:700;
-      cursor:pointer;
-    }
-    .btn-yes{
-      height:46px;
-      border-radius:10px;
-      border:none;
-      background:linear-gradient(135deg,#16a34a,#15803d);
-      color:#fff;
-      font-size:15px;
-      font-weight:800;
-      cursor:pointer;
-      box-shadow:0 6px 16px rgba(22,163,74,.32);
-    }
-    .btn-yes:active{transform:scale(.97)}
-
-    @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-
-    @media (max-width:480px){
-      .hero-banner{height:165px}
-      .avatar{width:98px;height:98px;margin:-49px auto 12px}
-      .name{font-size:24px}
-      .features{grid-template-columns:1fr;gap:8px}
-      .stat-val{font-size:16px}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUMPS - Cricket Lovers Community</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+body{background:#060a14;color:#fff;text-align:center}
+.hero-banner{position:relative;height:220px;overflow:hidden;background:#000}
+.hero-banner img{width:100%;height:100%;object-fit:cover;opacity:0.6}
+.live-pill{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.2);backdrop-filter:blur(10px);padding:6px 14px;border-radius:100px;font-size:12px;letter-spacing:1px;display:flex;align-items:center;gap:6px}
+.live-dot{width:8px;height:8px;background:#00ff88;border-radius:50%;box-shadow:0 0 8px #00ff88;animation:pulse 1.5s infinite}
+@keyframes pulse{0%{opacity:1} 50%{opacity:0.5} 100%{opacity:1}}
+.profile-section{margin-top:-50px;position:relative;z-index:2;padding:0 16px}
+.avatar{width:100px;height:100px;border-radius:50%;border:3px solid #00d4ff;object-fit:cover;box-shadow:0 0 20px rgba(0,212,255,0.4)}
+h1{margin-top:12px;font-size:28px;font-weight:800}
+h1 span{color:#00d4ff;font-size:14px;font-weight:500;display:block;margin-top:4px}
+.subtitle{color:#a0aec0;font-size:14px;margin:12px auto;max-width:320px;line-height:1.5}
+.stats{display:flex;justify-content:space-around;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:16px 0;margin:20px 0}
+.stats b{font-size:18px;display:block;color:#fff}
+.stats span{font-size:11px;color:#a0aec0;letter-spacing:0.5px}
+.cta-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(90deg,#00d4ff,#008cff);color:#fff;text-decoration:none;padding:16px;border-radius:100px;font-weight:700;font-size:16px;margin:16px 0;box-shadow:0 8px 20px rgba(0,140,255,0.3);transition:0.2s}
+.cta-btn:active{transform:scale(0.97)}
+.features{text-align:left;display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.feat{background:rgba(255,255,255,0.06);border-left:3px solid #00d4ff;padding:14px 16px;border-radius:10px;font-size:14px;display:flex;align-items:center;gap:10px}
+.disclaimer{font-size:11px;color:#718096;margin:24px 0;line-height:1.6;border-top:1px solid rgba(255,255,255,0.08);padding-top:16px}
+</style>
 </head>
 <body>
 
-  <!-- Full-Width Hero Banner -->
-  <header class="hero-banner">
-    <span class="live-pill"><span class="live-dot"></span>LIVE CHANNEL</span>
-    <img src="https://i.pinimg.com/1200x/b2/88/29/b288298b7f0af2d909de3be4e3b393ca.jpg" alt="" decoding="async" fetchpriority="high">
-  </header>
+<header class="hero-banner">
+  <span class="live-pill"><span class="live-dot"></span>LIVE CRICKET COMMUNITY</span>
+  <img src="https://i.pinimg.com/1200x/b2/88/29/b288298b7f0af2d909de3be4e3b393ca.jpg" alt="Cricket Stadium">
+</header>
 
-  <!-- Main Profile & CTA -->
-  <main class="profile-section">
-    <div class="wrap">
-      <img src="https://d1yei2z3i6k35z.cloudfront.net/13184094/6b03fcfe555184.79880462_photo_2026-10-31_10-37-28.jpg" class="avatar" id="brandAvatar" alt="STUMPS ~" width="112" height="112" decoding="async" fetchpriority="high">
+<main class="profile-section">
+  <div class="wrap">
+    <img src="https://d1yei2z3i6k35z.cloudfront.net/13184094/6b03fcfe555184.79880462_photo_2026-10-31_10-37-28.jpg" class="avatar" alt="STUMPS">
+    <h1>STUMPS <span style="display:inline;color:#00d4ff">✓ Verified Community</span>
+    <span>Cricket Analysis & Fan Community</span></h1>
+    
+    <p class="subtitle">India ki sabse active Cricket Community. Daily Match Analysis, Playing 11 Updates & Expert Insights.</p>
 
-      <h1 class="name">
-        STUMPS ~
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="10" fill="#2481cc"/>
-          <path d="M8 12.4l2.6 2.6 5.6-5.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </h1>
-      <p class="subs">89.4% Win Rate &bull; Daily Free Signals</p>
-      <p class="bio">India ka sabse trusted <b>Cricket Prediction Channel</b> 🏏<br><b>Match &bull; Toss &bull; Session</b> ki best tips daily yahan milegi.</p>
-
-      <div class="stats-strip">
-        <div class="stat-item">
-          <div class="stat-val">48.2K+</div>
-          <div class="stat-lbl">Members</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">89.4%</div>
-          <div class="stat-lbl">Accuracy</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">24/7</div>
-          <div class="stat-lbl">Live Updates</div>
-        </div>
-      </div>
-
-      <div class="features">
-        <div class="feat">🏏 Match Winner Calls</div>
-        <div class="feat">🪙 Accurate Toss Notes</div>
-        <div class="feat">📊 Session Lambi/Khadi</div>
-        <div class="feat">⚡ Instant Telegram Alerts</div>
-      </div>
-
-      <button class="join-btn tg-trigger" id="mainBtn" type="button">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/></svg>
-        <span>JOIN CHANNEL</span>
-      </button>
+    <div class="stats">
+      <div><b>48K+</b><span>Members</span></div>
+      <div><b>Daily</b><span>Updates</span></div>
+      <div><b>24/7</b><span>Live Alerts</span></div>
     </div>
-  </main>
 
-  <!-- Full-Width Recent Updates -->
-  <section class="updates-band" aria-label="Recent Telegram Highlights">
-    <div class="wrap">
-      <div class="updates-head">
-        <span class="updates-title">Recent Channel Updates</span>
-        <span class="verified-tag">Verified Feed</span>
-      </div>
-      <div class="msg-list">
-        <div class="msg-item"><strong>Pre-Match Brief:</strong> Pitch report, dew factor &amp; playing XI impact shared 45 mins before toss.</div>
-        <div class="msg-item"><strong>In-Play Alerts:</strong> Powerplay &amp; death-over momentum calls posted directly inside Telegram.</div>
-      </div>
-    </div>
-  </section>
+    <a href="https://t.me/+Nv6xuRNs9UM2NDg9" class="cta-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+      JOIN TELEGRAM CHANNEL
+    </a>
 
-  <!-- Classic Minimal Footer -->
-  <footer class="meta-footer">
-    <div class="wrap meta-footer-inner">
-      <span>Official Invite Access</span>
-      <a href="https://t.me/quicklygrow" class="handle">View Advertiser</a>
+    <div class="features">
+      <div class="feat">🏏 Daily Match Analysis & Insights</div>
+      <div class="feat">📋 Playing 11 & Pitch Report Updates</div>
+      <div class="feat">📊 Pre-Match Discussion & Polls</div>
+      <div class="feat">⚡ Instant Cricket News Alerts</div>
     </div>
-  </footer>
 
-  <!-- Bottom Sticky Button -->
-  <div class="bottom-bar">
-    <div class="bottom-inner">
-      <button class="join-btn tg-trigger" id="bottomBtn" type="button">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/></svg>
-        <span>Open Telegram and Join</span>
-      </button>
-    </div>
+    <a href="https://t.me/+Nv6xuRNs9UM2NDg9" class="cta-btn" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);box-shadow:none;">
+      Open Telegram and Join
+    </a>
+
+    <p class="disclaimer">
+      Disclaimer: This community is for cricket fans and educational purposes only. We share cricket news, analysis and opinions for entertainment. No financial advice.
+    </p>
   </div>
+</main>
 
-  <!-- 21+ Confirmation Popup -->
-  <div class="modal-backdrop" id="ageModal" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
-    <div class="modal-card">
-      <div class="modal-badge">AGE CONFIRMATION</div>
-      <h2 class="modal-title" id="ageTitle">Are You 21+</h2>
-      <p class="modal-sub">You can join this community after confirming, because it's not for child's</p>
-      <div class="modal-actions">
-        <button type="button" class="btn-no" id="ageNoBtn">No</button>
-        <button type="button" class="btn-yes" id="ageYesBtn">Yes</button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    (function () {
-      const inviteHash = 'Nv6xuRNs9UM2NDg9';
-      const tgAppUrl = 'tg://join?invite=' + inviteHash;
-      const tgWebUrl = 'https://t.me/+' + inviteHash;
-
-      const MIN_STAY_SEC = 2.0;
-      const pageLoadedAt = Date.now();
-      let subCounted = false;
-
-      const triggers = document.querySelectorAll('.tg-trigger');
-      const modal = document.getElementById('ageModal');
-      const noBtn = document.getElementById('ageNoBtn');
-      const yesBtn = document.getElementById('ageYesBtn');
-
-      function trackSubscribeIfQualified(source, staySec) {
-        if (subCounted) return;
-        if (staySec > MIN_STAY_SEC && window.fbq) {
-          subCounted = true;
-          window.fbq('track', 'Subscribe', {
-            source: source,
-            stay_sec: Number(staySec.toFixed(2))
-          });
-        }
-      }
-
-      function triggerSchemeAndPopup(source) {
-        const staySec = (Date.now() - pageLoadedAt) / 1000;
-        trackSubscribeIfQualified(source, staySec);
-
-        // Trigger Telegram scheme link
-        window.location.href = tgAppUrl;
-
-        // Show 21+ popup
-        modal.classList.add('show');
-      }
-
-      triggers.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          triggerSchemeAndPopup(btn.id || 'tg_btn');
-        });
-      });
-
-      noBtn.addEventListener('click', function () {
-        modal.classList.remove('show');
-      });
-
-      yesBtn.addEventListener('click', function () {
-        modal.classList.remove('show');
-        window.location.href = tgWebUrl;
-      });
-
-      modal.addEventListener('click', function (e) {
-        if (e.target === modal) {
-          modal.classList.remove('show');
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
